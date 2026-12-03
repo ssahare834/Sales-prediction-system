@@ -1,13 +1,11 @@
 # 📊 Sales and Stock Prediction System
 
 ## 🎯 Business Problem
-
 Retail and e-commerce businesses face critical challenges:
 - **Stockouts** lead to lost sales and customer dissatisfaction
 - **Overstock** ties up capital and increases holding costs
 - **Poor forecasting** results in inefficient inventory management
 - **Lack of visibility** into future demand trends
-
 This system solves these problems by providing:
 - Accurate sales forecasting (7, 14, 30, 90 days ahead)
 - Optimal stock level recommendations
